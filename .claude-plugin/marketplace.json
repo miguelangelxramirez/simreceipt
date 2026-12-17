@@ -1,0 +1,17 @@
+{
+  "name": "simreceipt",
+  "description": "simreceipt for Claude Code: the /simreceipt skill and its CLI.",
+  "owner": {
+    "name": "miguelangelxramirez",
+    "url": "https://github.com/miguelangelxramirez"
+  },
+  "plugins": [
+    {
+      "name": "simreceipt",
+      "source": "./",
+      "description": "Before/after receipts for UI changes in the iOS Simulator: side-by-side image, GIF and markdown for your PR, plus a loud warning when the fix never reached the screen.",
+      "category": "development",
+      "tags": ["ios", "xcode", "swiftui", "simulator", "screenshots"]
+    }
+  ]
+}
